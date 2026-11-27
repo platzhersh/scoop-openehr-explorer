@@ -4,7 +4,7 @@
     "homepage": "https://openehr-explorer.dev/",
     "license": "Apache-2.0",
     "url": "https://github.com/platzhersh/openehr-explorer/releases/download/v0.11.0/openEHR.Explorer_0.11.0_x64-setup.exe",
-    "hash": "0eb392c1bf760f385ce8c111f4f696ac280d434cd2a19da0fee97aa8bd8d35b4",
+    "hash": "b87393acb3a698673f492b29a2f8f6cb29f6982ba507f5511b20b7909dd4941d",
     "installer": {
         "file": "openEHR.Explorer_0.11.0_x64-setup.exe",
         "args": [
