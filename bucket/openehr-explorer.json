@@ -1,12 +1,12 @@
 {
-    "version": "0.11.0",
+    "version": "0.12.0",
     "description": "Browse, query, and inspect any openEHR CDR — no curl required.",
     "homepage": "https://openehr-explorer.dev/",
     "license": "Apache-2.0",
-    "url": "https://github.com/platzhersh/openehr-explorer/releases/download/v0.11.0/openEHR.Explorer_0.11.0_x64-setup.exe",
-    "hash": "b87393acb3a698673f492b29a2f8f6cb29f6982ba507f5511b20b7909dd4941d",
+    "url": "https://github.com/platzhersh/openehr-explorer/releases/download/v0.12.0/openEHR.Explorer_0.12.0_x64-setup.exe",
+    "hash": "d1d0948926e3d0615983823553340b9cf76161b245f6500ffb60cdcd7cf073c5",
     "installer": {
-        "file": "openEHR.Explorer_0.11.0_x64-setup.exe",
+        "file": "openEHR.Explorer_0.12.0_x64-setup.exe",
         "args": [
             "/S",
             "/D=$dir"
